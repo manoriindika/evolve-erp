@@ -30,7 +30,7 @@
                                 <label for="department_id">Department <span class="text-danger">*</span></label>
                                 <select class="form-control @error('department_id') is-invalid @enderror" 
                                         id="department_id" name="department_id" required>
-                                    <option value="">Select Department</option>
+                                    <option value="">Select Departments</option>
                                     @foreach($departments as $department)
                                         <option value="{{ $department->id }}" {{ old('department_id') == $department->id ? 'selected' : '' }}>
                                             {{ $department->name }}
